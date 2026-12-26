@@ -15,11 +15,11 @@
 
     <div class="lang-block" lang="en">
       <h1>Tsuzuri Privacy Policy</h1>
-      <p>Last updated: 25 December 2026. Version 1.7.</p>
+      <p>Last updated: 26 December 2026. Version 1.8.</p>
       <p>
         Tsuzuri is an offline-first study app for Japanese kana and kanji. You
-        can use the entire app in guest mode without signing in or connecting to
-        the internet. Google Sign-In is completely optional.
+        can use the core study features in guest mode without signing in or
+        connecting to the internet. Google Sign-In is completely optional.
       </p>
       <h2>What the app stores on your phone</h2>
       <p>
@@ -50,8 +50,8 @@
         <li>
           <strong>Amplitude (product analytics):</strong> Records pseudonymous
           app interaction events (session start and end, onboarding completed,
-          first kanji written by surface, review session started and completed
-          with card counts, and optional sign-up method) linked only to a
+          first kanji written by surface, review sessions started, completed or
+          exited with card counts, and optional sign-up method) linked only to a
           random, app-generated install ID (UUID) stored on your device.
           Advertising ID, App Set ID, IP address, location (city, region,
           country), carrier, attribution, screen text, and deep links are
@@ -61,21 +61,27 @@
         </li>
         <li>
           <strong>Sentry (crash reporting and diagnostics):</strong> Captures
-          uncaught app errors, native crash logs, stack traces, basic device,
-          OS, and app release diagnostics, and sampled performance traces (5% by
-          default) over HTTPS so we can diagnose and fix crashes. Default
-          personal data, screenshots, and view hierarchies are disabled.
+          installation identifiers, uncaught app errors, native crash logs,
+          stack traces, basic device, OS, and app release diagnostics, and
+          sampled performance traces (5% by default) over HTTPS so we can
+          diagnose and fix crashes. Default personal data, screenshots, and view
+          hierarchies are disabled.
         </li>
       </ul>
+      <h2 id="telemetry-deletion">Request deletion of Tsuzuri telemetry</h2>
       <p>
         Analytics and crash diagnostics are retained under Amplitude and Sentry
         project retention policies solely to improve app reliability and study
         flows, and are never sold or used for advertising. Using
-        <strong>Delete my data</strong> clears local data on your phone,
-        including the local install ID, but does not retroactively erase
-        historical events or crash logs already sent to Amplitude or Sentry. To
-        request deletion or ask questions about telemetry data, email
+        <strong>Delete my data</strong> clears local study data. It does not
+        reset telemetry identifiers or erase historical events or crash logs
+        already sent to Amplitude or Sentry. To request deletion or ask
+        questions about telemetry data, email
         <a href="mailto:hanxingzi862@gmail.com">hanxingzi862@gmail.com</a>.
+        Include the app version and approximate dates of use. Do not send
+        passwords or study records. We may need more information to locate
+        pseudonymous records. We will request deletion of matching data from the
+        relevant providers.
       </p>
       <h2>Optional Speak Mode (Live AI Voice Tutor)</h2>
       <p>
@@ -130,8 +136,9 @@
       </p>
       <h2>Children</h2>
       <p>
-        The app is intended for learners aged 13 and older and collects no data
-        when used in offline guest mode.
+        The app is intended for learners aged 13 and older. In telemetry-enabled
+        builds, analytics and crash reporting also apply to guests. Offline
+        events may upload after reconnection.
       </p>
       <h2>Changes</h2>
       <p>
@@ -147,9 +154,9 @@
 
     <div class="lang-block" lang="ja">
       <h1>つづり（Tsuzuri）プライバシーポリシー</h1>
-      <p>最終更新：2026年12月25日。バージョン 1.7。</p>
+      <p>最終更新：2026年12月26日。バージョン 1.8。</p>
       <p>
-        つづりは、ひらがな・カタカナ・漢字を学ぶオフライン優先の学習アプリです。サインインやインターネット接続なしで、ゲストモードのまま全機能を利用できます。Google
+        つづりは、ひらがな・カタカナ・漢字を学ぶオフライン優先の学習アプリです。サインインやインターネット接続なしで、ゲストモードのまま基本の学習機能を利用できます。Google
         サインインは任意です。
       </p>
       <h2>端末に保存される情報</h2>
@@ -176,8 +183,8 @@
       <ul>
         <li>
           <strong>Amplitude（プロダクト分析）：</strong>
-          端末内で生成したランダムな匿名インストール
-          ID（UUID）のみを使用し、基本的なアプリ操作イベント（セッション開始・終了、オンボーディング完了、初回漢字書き取りの画面種別、復習セッションの開始・完了およびカード枚数、任意のサインアップ手段）を記録します。広告
+          端末内で生成したランダムな仮名インストール
+          ID（UUID）のみを使用し、基本的なアプリ操作イベント（セッション開始・終了、オンボーディング完了、初回漢字書き取りの画面種別、復習セッションの開始・完了・途中退出およびカード枚数、任意のサインアップ手段）を記録します。広告
           ID、App Set ID、IP
           アドレス、位置情報（市区町村・地域・国）、通信事業者、アトリビューション、画面テキスト、ディープリンクの収集は無効です。メールアドレス、氏名、Firebase
           UID、手書きストロークデータ、個別の漢字文字は送信しません。イベントは端末に一時保存され、HTTPS
@@ -185,21 +192,22 @@
         </li>
         <li>
           <strong>Sentry（クラッシュ報告・診断情報）：</strong>
-          未処理エラー、ネイティブクラッシュログ、スタックトレース、基本的な端末・OS・アプリバージョン情報、およびサンプリングされたパフォーマンス計測（既定
+          インストール識別子、未処理エラー、ネイティブクラッシュログ、スタックトレース、基本的な端末・OS・アプリバージョン情報、およびサンプリングされたパフォーマンス計測（既定
           5%）を HTTPS
           経由で収集し、クラッシュの原因調査と安定性向上に利用します。既定の個人データ送信、スクリーンショット添付、ビュー階層添付は無効です。
         </li>
       </ul>
+      <h2>つづりの分析データの削除依頼</h2>
       <p>
         分析およびクラッシュ診断データは、アプリの品質向上と不具合修正のみを目的として
         Amplitude および Sentry
         の保持設定に従って保管され、広告目的での利用や第三者への販売は行いません。アプリ内の
         <strong>データを削除</strong>
-        を実行すると端末内の学習データとローカルのインストール ID
-        は消去されますが、すでに Amplitude や Sentry
+        を実行すると端末内の学習データは消去されますが、分析用の識別子はリセットされず、すでに
+        Amplitude や Sentry
         へ送信済みの履歴は遡って削除されません。削除依頼やお問い合わせは
         <a href="mailto:hanxingzi862@gmail.com">hanxingzi862@gmail.com</a>
-        までご連絡ください。
+        までご連絡ください。アプリのバージョンとおおよその利用日をお知らせください。パスワードや学習記録は送らないでください。仮名化された記録の特定に追加情報をお願いする場合があります。該当するデータの削除を各サービスに依頼します。
       </p>
       <h2>任意のスピーキング機能（ライブ AI 音声チューター）</h2>
       <p>
@@ -249,7 +257,7 @@
       <h2>お子様について</h2>
       <p>
         本アプリは 13
-        歳以上の学習者を対象としており、オフラインのゲスト利用では個人情報を収集しません。
+        歳以上の学習者を対象としています。分析が有効な版では、ゲスト利用時にも分析とクラッシュ報告が有効で、オフライン時に保存したデータを再接続後に送信することがあります。
       </p>
       <h2>変更</h2>
       <p>
